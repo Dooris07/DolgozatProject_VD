@@ -128,7 +128,7 @@ namespace DolgozatProject
         [Test]
         public void NincsElemAListabanElegseges()
         {
-            Assert.That(jegy.Elegseges, Throws.TypeOf<InvalidOperationException>());
+            Assert.That(() => jegy.Elegseges, Throws.TypeOf<InvalidOperationException>());
         }
 
         // Kozepes
@@ -165,7 +165,7 @@ namespace DolgozatProject
         [Test]
         public void NincsElemAListabanKozepes()
         {
-            Assert.That(jegy.Kozepes, Throws.TypeOf<InvalidOperationException>());
+            Assert.That(() => jegy.Kozepes, Throws.TypeOf<InvalidOperationException>());
         }
 
         // Jo
@@ -202,7 +202,7 @@ namespace DolgozatProject
         [Test]
         public void NincsElemAListabanJo()
         {
-            Assert.That(jegy.Jo, Throws.TypeOf<InvalidOperationException>());
+            Assert.That(() => jegy.Jo, Throws.TypeOf<InvalidOperationException>());
         }
 
         // Jeles
@@ -230,7 +230,7 @@ namespace DolgozatProject
         [Test]
         public void NincsElemAListabanJeles()
         {
-            Assert.That(jegy.Jeles, Throws.TypeOf<InvalidOperationException>());
+            Assert.That(() => jegy.Jeles, Throws.TypeOf<InvalidOperationException>());
         }
 
         // Gyanus
@@ -288,7 +288,7 @@ namespace DolgozatProject
         [Test]
         public void NincsElemAListabanErvenytelen()
         {
-            Assert.That(jegy.Ervenytelen, Throws.TypeOf<InvalidOperationException>());
+            Assert.That(() => jegy.Ervenytelen, Throws.TypeOf<InvalidOperationException>());
         }
     }
 }
